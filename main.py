@@ -15,8 +15,7 @@ you = youdict[youstr]
 print(f"You chose {reversedict[you]}\ncomputer chose {reversedict[computer]}")
 
 if(computer == you):
-    print("it's a draw")
-
+    print("It's Tie")
 else:
     if(computer == -1 and you == 1):
         print("You win")
